@@ -1,0 +1,2 @@
+D:/Cworkspace/hello_vscode/build/CMakeFiles/ALL_BUILD.dir
+D:/Cworkspace/hello_vscode/build/CMakeFiles/ZERO_CHECK.dir

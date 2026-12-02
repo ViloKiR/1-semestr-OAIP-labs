@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\Cworkspace\hello_vscode\build\CMakeFiles\758aaee0c7e2ee184ef13cfb2a82c75a\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{F40D06C5-7572-3354-A45F-24D7A84643D5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

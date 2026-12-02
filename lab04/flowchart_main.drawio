@@ -1,0 +1,216 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Полная блок-схема main" id="main-flow-full">
+    <mxGraphModel dx="900" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="3300" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="f1" value="Начало" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="320" y="20" width="200" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f2" value="Вывод &quot;Enter minutes:&quot;&#10;minutes = read_number_double(1, 1000000)" style="shape=parallelogram;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="190" y="110" width="460" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f3" value="Вывод &quot;Enter distance(km):&quot;&#10;distance = read_number_double(0.001, 1000000)" style="shape=parallelogram;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="190" y="200" width="460" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f4" value="Вывод &quot;Enter bike type(1 or 2):&quot;&#10;bike_type = read_type_bike()" style="shape=parallelogram;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="190" y="290" width="460" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f5" value="Вывод &quot;Enter start value of battery(%):&quot;&#10;battery_start = read_number_double(0, 100)" style="shape=parallelogram;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="190" y="380" width="460" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f6" value="Вывод &quot;Enter end value of battery(%):&quot;&#10;battery_end = read_number_double(0, 100)" style="shape=parallelogram;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="190" y="470" width="460" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f7" value="Вывод &quot;Enter payment(BYN):&quot;&#10;payment = read_number_double(0, 1000000)" style="shape=parallelogram;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="190" y="560" width="460" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f8" value="fee_val = fee(bike_type)" style="shape=process;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="140" y="650" width="560" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f9" value="rate_val = rate(bike_type)" style="shape=process;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="140" y="720" width="560" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f10" value="total = total_pay(fee_val, rate_val, minutes)" style="shape=process;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="140" y="790" width="560" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f11" value="average_speed = find_speed(distance, minutes)" style="shape=process;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="140" y="860" width="560" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f12" value="battery_used = battery_find(battery_start, battery_end)" style="shape=process;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="140" y="930" width="560" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f13" value="consumption = consumption_find(battery_used, distance)" style="shape=process;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="140" y="1000" width="560" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f14" value="change = change_find(payment, total)" style="shape=process;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="140" y="1070" width="560" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f15" value="statuss = status_find(battery_end, battery_start,&#10;payment, total, average_speed, bike_type)" style="shape=process;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="140" y="1140" width="560" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f16" value="otchet(total, average_speed, battery_used,&#10;consumption, change, statuss)" style="shape=parallelogram;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="190" y="1220" width="460" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f17" value="print_status(statuss)&#10;(вызывается внутри otchet,&#10;печатает текстовое имя статуса)" style="shape=parallelogram;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="190" y="1300" width="460" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f18" value="Вызов run_level8(minutes, distance, bike_type,&#10;battery_start, battery_end, payment)" style="shape=process;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="140" y="1390" width="560" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f19" value="print_scenario(minutes×0.75, distance, bike_type,&#10;battery_start, battery_end, payment)" style="shape=process;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="140" y="1470" width="560" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f20" value="print_scenario(minutes, distance, bike_type,&#10;battery_start, battery_end, payment)" style="shape=process;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="140" y="1550" width="560" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f21" value="print_scenario(minutes×1.25, distance, bike_type,&#10;battery_start, battery_end, payment)" style="shape=process;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="140" y="1630" width="560" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f22" value="Вызов run_level7()" style="shape=process;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="140" y="1710" width="560" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f23" value="check_double(1): total_pay(fee(1),rate(1),30) ?= 5.1" style="shape=process;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="140" y="1780" width="560" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f24" value="check_double(2): find_speed(10,30) ?= 20.0" style="shape=process;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="140" y="1850" width="560" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f25" value="check_status(3): status_find(90,80,10,5,20,1) ?= DATA_ERROR" style="shape=process;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="140" y="1920" width="560" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f26" value="check_status(4): status_find(50,80,10,5,25,1) ?= COMPLETE" style="shape=process;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="140" y="1990" width="560" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f27" value="check_status(5): status_find(5,80,1,5,30,2) ?= PAYMENT_REQUIRED" style="shape=process;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="140" y="2060" width="560" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f28" value="f7 = сумма неудачных проверок уровня 7" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="140" y="2130" width="560" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f29" value="Вызов run_level9()" style="shape=process;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="140" y="2200" width="560" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f30" value="property_cost(): цикл по bike_type и минутам,&#10;проверка монотонности total_pay" style="shape=process;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="140" y="2270" width="560" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f31" value="property_speed(): проверка find_speed(10,2m) = find_speed(10,m)/2" style="shape=process;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="140" y="2350" width="560" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f32" value="property_battery(): цикл по battery_find(100, end)&#10;для end от 0 до 100" style="shape=process;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="140" y="2430" width="560" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f33" value="property_payment(): проверка границы PAYMENT_REQUIRED&#10;вокруг total" style="shape=process;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="140" y="2510" width="560" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f34" value="f9 = сумма неудачных свойств уровня 9" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="140" y="2590" width="560" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f35" value="Вызов run_level10()" style="shape=process;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="140" y="2660" width="560" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f36" value="original_bad = check_zero_minutes(total_pay(fee(1),rate(1),0))" style="shape=process;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="140" y="2730" width="560" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f37" value="mutant_bad = check_zero_minutes(total_pay_mutant(fee(1),rate(1),0))" style="shape=process;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="140" y="2810" width="560" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f38" value="f10 = original_bad ИЛИ (НЕ mutant_bad)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="140" y="2890" width="560" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f39" value="failed = f7 + f9 + f10" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="140" y="2960" width="560" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f40" value="Вывод &quot;Failed checks: %d&quot;" style="shape=parallelogram;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="190" y="3030" width="460" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f41" value="Конец" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="320" y="3110" width="200" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f1" target="f2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f2" target="f3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f3" target="f4"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f4" target="f5"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f5" target="f6"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f6" target="f7"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f7" target="f8"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f8" target="f9"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f9" target="f10"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f10" target="f11"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f11" target="f12"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f12" target="f13"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f13" target="f14"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f14" target="f15"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f15" target="f16"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f16" target="f17"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f17" target="f18"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f18" target="f19"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f19" target="f20"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f20" target="f21"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f21" target="f22"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f22" target="f23"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f23" target="f24"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f24" target="f25"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f25" target="f26"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f26" target="f27"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f27" target="f28"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f28" target="f29"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f29" target="f30"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f30" target="f31"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f31" target="f32"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f32" target="f33"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f33" target="f34"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f34" target="f35"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f35" target="f36"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f36" target="f37"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f37" target="f38"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f38" target="f39"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f39" target="f40"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="f40" target="f41"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
